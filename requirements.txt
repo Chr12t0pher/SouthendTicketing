@@ -1,6 +1,0 @@
-flask
-flask-caching
-flask-SQLAlchemy
-requests
-xmltodict
-bs4
